@@ -67,5 +67,18 @@ $userModel->last_login_time = time();
 $userModel->save();
 ```
 运行后可以返回 ture 或 false 表示成功或失败。
-可以通过 `$userModel->lastInsertId` 或者 `$userModel->getLastInsertId()` 或者 `$userModel->id` 获取刚刚插入的 `id`
+可以通过 
+``` php
+$userModel->lastInsertId;
+```
+ 或者 
+``` php
+$userModel->getLastInsertId()
+```
+或者 `$userModel->id` 获取刚刚插入的 `id`
+
+**4.通过model查找获取数据表的实例:**
+``` php
+$userModel = Users::find(['id'=>1]);
+```
 
