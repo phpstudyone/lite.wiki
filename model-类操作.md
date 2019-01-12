@@ -82,3 +82,10 @@ $userModel->getLastInsertId()
 $userModel = Users::find(['id'=>1]);
 ```
 如果有多个符合条件的数组，则会返回一个对象数组
+
+update url 某条数据
+```php
+$urlModel = Url::find(['id'=>1]);
+$urlModel->url= 'www.baidu.com';
+$urlModel->save();
+```
